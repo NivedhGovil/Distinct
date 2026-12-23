@@ -1,4 +1,4 @@
-# wcount
+# args-count
 
 A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency.
 
@@ -9,7 +9,7 @@ A lightweight Python command-line utility that counts how often each word appear
 ## Usage
 
 ```bash
-wcount.py [-h] [-i] words [words ...]
+args-count.py [-h] [-i] words [words ...]
 
 
 ### Arguments & Flags
