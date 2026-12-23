@@ -4,13 +4,13 @@ A lightweight Python command-line utility that counts how often each word appear
 
 ## Requirements
 
-- Python 3.6+ (uses f-strings and the standard library `argparse` module)
+- Python 3.8+ 
 
 ## Usage
 
 ```bash
 args-count.py [-h] [-i] words [words ...]
-
+```
 
 ### Arguments & Flags
 
