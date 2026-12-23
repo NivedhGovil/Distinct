@@ -16,15 +16,12 @@ def main():
     args_show(args,count)
 
 def counts(args, count):
-    
-    for i in args.words:
-        if args.i == True: 
-            i = str(i).lower()
-            count[i] = count.get(i,0) + 1
-        else:
-            count[i] = count.get(i,0) + 1
-
-
+  for word in args.words:
+    if args.ignore_case:
+      key = word.lower()
+      count[key] = count.get(key, 0) + 1
+    else:
+      count[word] = count.get(word, 0) + 1
 def json_reverse_check(args, count):
     if args.json: 
         ranked = sorted(count.items(), key=lambda item: item[1])

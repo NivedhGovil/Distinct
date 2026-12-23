@@ -70,12 +70,16 @@ Output:
 
 ### JSON output with --json
 
-```
+```bash
 python args_count.py -i --json apple banana Apple cherry banana apple
 ```
 Output: 
-```
-
+```json
+{
+  "cherry": 1,
+  "banana": 2,
+  "apple": 3
+}
 ```
 
 ## Notes on Behavior

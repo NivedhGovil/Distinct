@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-src/wcount/__init__.py
-src/wcount/wcount.py
-src/wcount.egg-info/PKG-INFO
-src/wcount.egg-info/SOURCES.txt
-src/wcount.egg-info/dependency_links.txt
-src/wcount.egg-info/top_level.txt
