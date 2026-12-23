@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/args-count/__init__.py
+src/args-count/args-count.py
+src/args_count.egg-info/PKG-INFO
+src/args_count.egg-info/SOURCES.txt
+src/args_count.egg-info/dependency_links.txt
+src/args_count.egg-info/top_level.txt

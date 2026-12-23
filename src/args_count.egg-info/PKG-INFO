@@ -1,0 +1,103 @@
+Metadata-Version: 2.4
+Name: args-count
+Version: 0.1.1
+Summary: A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency.
+Author: Nivedh Govil
+License: MIT
+Project-URL: Homepage, https://github.com/NivedhGovil/args-count/blob/main/README.md
+Project-URL: Documentation, https://github.com/NivedhGovil/args-count/blob/main/README.md
+Project-URL: Author-info, https://nivedhgovil.vercel.app
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Development Status :: 4 - Beta
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Topic :: Utilities
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# args-count
+
+A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency.
+
+## Requirements
+
+- Python 3.8+ 
+
+## Usage
+
+```bash
+args-count.py [-h] [-i] words [words ...]
+```
+
+### Arguments & Flags
+
+| Flag / Argument | Type | Required | Description |
+| :--- | :--- | :--- | :--- |
+| `words` | `str` (1 or more) | Yes | One or more words to count. |
+| `-i`, `--ignore-case` | Flag (`store_true`) | No | Ignore letter case by converting words to lowercase before counting. |
+| `-r`, `--reverse` | Flag (`store_true`) | No | Sort in descending order (highest to lowest count) instead of ascending. |
+| `--json` | Flag (`store_true`) | No | Print the sorted word counts as formatted JSON. |
+| `--a` | Flag (`store_true`) | No | Print the number of distinct words after the output. |
+| `-h`, `--help` | Flag | No | Show help message and exit. |
+
+
+## Examples
+
+### 1. Case-sensitive counting (default)
+
+```bash
+python word_tally.py apple banana Apple cherry banana apple
+```
+
+Output:
+
+```text
+1 banana
+1 cherry
+1 Apple
+3 apple
+```
+
+### 2. Case-insensitive counting with `-i`
+
+```bash
+python word_tally.py -i apple banana Apple cherry banana apple
+```
+
+Output:
+
+```text
+1 cherry
+2 banana
+3 apple
+```
+
+### Descending sort with -r and distinct count with --a
+
+```
+python args_count.py -i -r --a apple banana Apple cherry banana apple
+```
+
+Output:
+```
+3 apple
+2 banana
+1 cherry
+```
+
+### JSON output with --json
+
+```bash
+python args_count.py -i --json apple banana Apple cherry banana apple
+```
+Output: 
+```json
+{
+  "cherry": 1,
+  "banana": 2,
+  "apple": 3
+}
+```
+
+
