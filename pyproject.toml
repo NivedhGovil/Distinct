@@ -3,8 +3,8 @@ requires = ["setuptools>=61.0"] # Downloads setuptools
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "wcount"
-version = "0.1.0"
+name = "args-count"
+version = "0.1.1"
 authors = [{name = "Nivedh Govil"}]
 description = "A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency."
 readme = "README.md"
@@ -21,6 +21,6 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/NivedhGovil/Distinct/blob/main/README.md"
-Documentation = "https://github.com/NivedhGovil/Distinct/blob/main/README.md"
+Homepage = "https://github.com/NivedhGovil/args-count/blob/main/README.md"
+Documentation = "https://github.com/NivedhGovil/args-count/blob/main/README.md"
 Author-info = "https://nivedhgovil.vercel.app"
