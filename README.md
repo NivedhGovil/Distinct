@@ -17,8 +17,12 @@ args-count.py [-h] [-i] words [words ...]
 | Flag / Argument | Type | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `words` | `str` (1 or more) | Yes | One or more words to count. |
-| `-i` | Flag (`store_true`) | No | Ignore letter case by converting words to lowercase before counting. |
+| `-i`, `--ignore-case` | Flag (`store_true`) | No | Ignore letter case by converting words to lowercase before counting. |
+| `-r`, `--reverse` | Flag (`store_true`) | No | Sort in descending order (highest to lowest count) instead of ascending. |
+| `--json` | Flag (`store_true`) | No | Print the sorted word counts as formatted JSON. |
+| `--a` | Flag (`store_true`) | No | Print the number of distinct words after the output. |
 | `-h`, `--help` | Flag | No | Show help message and exit. |
+
 
 ## Examples
 
@@ -49,6 +53,29 @@ Output:
 1 cherry
 2 banana
 3 apple
+```
+
+### Descending sort with -r and distinct count with --a
+
+```
+python args_count.py -i -r --a apple banana Apple cherry banana apple
+```
+
+Output:
+```
+3 apple
+2 banana
+1 cherry
+```
+
+### JSON output with --json
+
+```
+python args_count.py -i --json apple banana Apple cherry banana apple
+```
+Output: 
+```
+
 ```
 
 ## Notes on Behavior
