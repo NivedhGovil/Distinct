@@ -82,6 +82,7 @@ Output:
 }
 ```
 
+----
 
 <img width="2240" height="961" alt="image" src="https://github.com/user-attachments/assets/931f72f7-eddb-4817-9e98-2990777044a2" />
 
