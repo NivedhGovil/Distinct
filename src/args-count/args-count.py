@@ -19,7 +19,7 @@ def counts(args, count):
   for word in args.words:
     if args.ignore_case:
       key = word.lower()
-      count[key] = count.get(key, 0) + 1
+      count[key] = count.get(key, 0) + 1 # It gets the current count of key in count (defaulting to 0 if missing), adds 1, and saves it back under key.
     else:
       count[word] = count.get(word, 0) + 1
 def json_reverse_check(args, count):
