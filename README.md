@@ -82,8 +82,4 @@ Output:
 }
 ```
 
-## Notes on Behavior
-
-* **Sorting order:** Output is sorted in ascending order by count (`lowest` to `highest`). Ties keep their relative dictionary insertion order.
-* **Quoted phrases:** Multi-word phrases passed in quotes (for example, `"hello world"`) are treated as a single token rather than split on spaces.
 
