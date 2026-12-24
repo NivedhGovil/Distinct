@@ -2,6 +2,10 @@
 
 A lightweight Python command-line utility that counts how often each word appears in the arguments passed to it and prints the results sorted from lowest to highest frequency.
 
+
+## Try it
+
+Go to https://pypi.org/project/args-count/ or https://github.com/NivedhGovil/args-count/releases/tag/v0.1.1
 ## Requirements
 
 - Python 3.8+ 
